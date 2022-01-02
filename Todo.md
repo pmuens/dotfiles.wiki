@@ -1,0 +1,25 @@
+- Only have `users.user` config in `darwin.nix`
+- Rename `users.users.philipp` to `users.users.pmuens` (and corresponding config)
+- Configure firm click (see nix darwin docs)
+- Integrate `home-manager` with `nix-darwin`
+  - https://www.reddit.com/r/NixOS/comments/jznwne/effectively_combining_homemanager_and_nixdarwin/
+  - https://nix-community.github.io/home-manager/index.html#sec-install-nix-darwin-module
+  - https://github.com/quasi-coherent/nixpkgs
+- Configure `gpg`
+- Configure `vim` / `neovim`
+  - https://github.com/burke/b/blob/master/etc/nix/home.nix#L183-L237
+  - https://github.com/srid/nixos-config/blob/master/home.nix#L96-L122
+  - https://github.com/yrashk/nix-home/blob/master/home.nix#L169-L190
+- Configure `tmux`
+  - https://github.com/LnL7/nix-darwin/blob/master/modules/examples/lnl.nix#L108-L112
+  - https://github.com/srid/nixos-config/blob/master/home.nix#L70-L89
+- Configure aliases
+  - https://github.com/LnL7/nix-darwin/blob/master/modules/examples/lnl.nix#L279
+- Programmatically the `~/code` directory
+  - https://discourse.nixos.org/t/creating-directories-and-files-declararively/9349
+  - https://discourse.nixos.org/t/adding-folders-and-scripts/5114
+  - https://discourse.nixos.org/t/setting-up-path-for-system-activationscripts/4034/6
+  - https://github.com/adisbladis/nixconfig/blob/7eee2b4eab7984232d81097da702c4675b9a657b/home-adisbladis-nixpkgs/home.nix#L6-L8
+  - https://github.com/NixOS/nixpkgs/blob/master/pkgs/build-support/trivial-builders.nix
+- Setup DNS programmatically
+  - https://github.com/bphenriques/dotfiles/blob/57d98e36bfee3e52abdd242c014034f42d95cd9e/hosts/personal-macos.nix#L10-L14
