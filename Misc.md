@@ -1,5 +1,3 @@
-# Misc
-
 - https://stackoverflow.com/questions/9270734/ssh-permissions-are-too-open-error
 - https://discourse.nixos.org/t/how-to-clear-up-warning-nix-search-path-does-not-exist/8234
 - https://github.com/NixOS/nix/issues/2982
